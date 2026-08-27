@@ -75,6 +75,11 @@ PDF/A conformance is an ISO-standardized version of the PDF for long term preser
 
 PDF/A conformance can be set using:
 ```
+
+## Slack notifications
+
+This Fission service sends pipeline notifications to the `team-fission-pipelines` Slack channel.
+
 ITextRenderer renderer = new ITextRenderer();
 renderer.setPDFXConformance(PdfWriter.PDFA1A);
 ```
